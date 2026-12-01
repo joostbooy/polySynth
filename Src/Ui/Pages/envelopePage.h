@@ -99,6 +99,7 @@ namespace EnvelopePage {
     envelope.paste(&settings_->selectedEnvelope());
 
     envelope.setClockSync(false);
+    envelope.setDelay(1.f);
 
     float holdTime;
     if (envelope.mode() == Envelope::TRIGGER) {

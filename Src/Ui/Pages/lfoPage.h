@@ -105,6 +105,7 @@ namespace LfoPage {
     lfo.setSkewSpread(0.f);
     lfo.setClockSync(false);
     lfo.setRandomMax(false);
+    lfo.setDelay(1.f);
     lfo.setSpeed(speed);  
     lfoEngine.init(&lfo);
 
