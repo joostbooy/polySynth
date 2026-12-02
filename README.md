@@ -9,12 +9,14 @@
     * Bandpass filter
     * 2 pole lowpass filter
     * 4 pole lowpass filter
+    * VCF routing in parallel or series
     * 2 VCO's
     * VCO sync
-    * Filter & VCO FM
+    * Filter FM
+    * Linear VCO FM
     * AM
     * Pan
-    * Overdrive
+    * Ring modulation
     * Wavefolder per VCO
 - Digital recall of all parameters, 100+ presets
 - Modulation matrix
@@ -37,6 +39,8 @@
 - Ha Thach 			https://docs.tinyusb.org/en/latest/
 - Moritz klein  https://github.com/moritzklein89
 - Befaco    https://github.com/Befaco
+- René Schmitz	https://www.schmitzbits.de
+- Bill Jehle	https://www.youtube.com/@MadScientistGuitarLab
 
 ## License
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
